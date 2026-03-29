@@ -1,0 +1,11 @@
+[Unit]
+Description=Huawei MateBook 14s sound fix
+After=wireplumber.service
+
+[Service]
+ExecStart=%h/.local/bin/huawei-sound-fix.sh
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
